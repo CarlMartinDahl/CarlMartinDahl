@@ -11,14 +11,18 @@ I combine governance design with hands-on development in Node.js and Python,
 using Codex and GPT-based workflows as engineering tools rather than decision
 authorities.
 
-## Currently building
+## Selected projects
 
 - [Governance Contracts](https://github.com/CarlMartinDahl/governance-contracts) -
   fail-closed contracts, JSON schemas, validators, and tested Node.js seams for
   source-bound human-review workflows.
-- [Synthetic demo](https://carlmartindahl.github.io/governance-contracts/) - a
-  90-second demonstration using fabricated input to show a bounded failure mode
-  and the human-review boundary.
+- [Governance-First Security Architecture](https://github.com/CarlMartinDahl/governance-first-security-architecture) -
+  a documentation-only security architecture project for governing sensitive
+  human- and AI-assisted decisions before implementation, currently frozen for
+  external review.
+- [Synthetic demo](https://carlmartindahl.github.io/governance-contracts/) -
+  a 90-second demonstration using fabricated input to show a bounded failure
+  mode and the human-review boundary.
 
 ## Focus
 
